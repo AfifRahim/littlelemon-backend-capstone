@@ -1,0 +1,27 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Lemon</title>
+  <link rel="stylesheet" href="{% static 'restaurant/style.css' %}">
+</head>
+<body>
+  <header>
+    <h1>Little Lemon</h1>
+    <nav><a href="/restaurant/">Home</a> <a href="/restaurant/menu/">Menu API</a> <a href="/restaurant/booking/tables/">Booking API</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h2>Chicago</h2>
+      <p>We are a family owned Mediterranean restaurant, focused on traditional recipes served with a modern twist.</p>
+    </section>
+    <section>
+      <h2>About</h2>
+      <p>Little Lemon is owned by two Italian brothers, Mario and Adrian, who moved to the United States to pursue their shared dream of owning a restaurant.</p>
+    </section>
+  </main>
+  <footer><p>Little Lemon &middot; Chicago, Illinois</p></footer>
+</body>
+</html>
